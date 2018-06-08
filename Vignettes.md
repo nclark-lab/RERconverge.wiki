@@ -1,1 +1,1 @@
-For more information on running RERConverge, please see the full documentation ***(Link to R documentation)*** and R vignettes. ***(Link to R vignettes)***
+For more information on running RERConverge, please see the full documentation ([Link](https://github.com/nclark-lab/RERconverge/blob/master/vignettes/WalkThroughBinaryVignetteWynn.html) to R documentation) and R vignettes. ***(Link to R vignettes)***
