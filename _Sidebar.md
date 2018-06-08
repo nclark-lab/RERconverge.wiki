@@ -2,4 +2,4 @@
 * [Getting Started](./Getting-Started)
   * [Install](./Install)
   * [Run](./Run)
-  * [Vignette](./Vignette)
+  * [Vignette](./Vignettes)
