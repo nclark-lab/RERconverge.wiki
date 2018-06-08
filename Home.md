@@ -1,1 +1,1 @@
-Welcome to the RERconverge wiki!
+RERConverge is a set of software written in R that estimates the correlation between relative evolutionary rates of genes and the evolution of a convergent binary or continuous trait across a phylogeny.
