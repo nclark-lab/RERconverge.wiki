@@ -120,7 +120,15 @@ If you are interested in installing from the source, please follow the steps sho
    knitr
    RcppArmadillo   
    ```
-6. Install from Github
+6. If you are going to install it in R command window, you can skip this step. Otherwise if you going to directly install it in RStudio, follow this step.
+   - create `~/.R/Makevars` file
+   - add the following lines to the file
+   ```
+   CC=/usr/local/clang6/bin/clang
+   CXX=/usr/local/clang6/bin/clang++
+   CXX11=/usr/local/clang6/bin/clang++
+   ```
+7. Install from Github
   ```
   library(devtools)
   install_github("nclark-lab/RERconverge")
