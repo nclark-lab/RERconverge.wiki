@@ -2,7 +2,7 @@
 1. R >= 3.3.0
 2. For Mac users, you can directly install from the binary file 
    - `R CMD INSTALL RERconverge_0.1.0.tgz`
-
+   - The binary file is located here `https://github.com/wgmao/RERconverge/tree/master/OS` and it is not up to date.
 
 # Ubuntu 14.04 (64 bit), Ubuntu 16.04 (64 bit)
 1. Install R
