@@ -28,6 +28,9 @@
    geiger
    knitr
    RcppArmadillo   
+   weights
+   phangorn
+   ```
 4. Install from Github
    ```
    library(devtools)
@@ -60,6 +63,9 @@
    geiger
    knitr
    RcppArmadillo   
+   weights
+   phangorn
+   ```
 4. Install from Github
    ```
    library(devtools)
@@ -84,7 +90,10 @@
    ├──Rcpp
    geiger
    knitr
-   RcppArmadillo   
+   RcppArmadillo
+   weights
+   phangorn   
+   ```
 4. Install from Github
   ```
   library(devtools)
@@ -119,7 +128,9 @@ If you are interested in installing from the source, please follow the steps sho
    ├──Rcpp
    geiger
    knitr
-   RcppArmadillo   
+   RcppArmadillo 
+   weights
+   phangorn  
    ```
 6. If you are going to install it in R command window, you can skip this step. Otherwise if you going to directly install it in RStudio, follow this step.
    - create `~/.R/Makevars` file
