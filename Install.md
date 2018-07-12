@@ -133,6 +133,7 @@ If you are interested in installing from the source, please follow the steps sho
    phangorn  
    ```
 6. If you are going to install it in R command window, you can skip this step. Otherwise if you going to directly install it in RStudio, follow this step.
+   - create `~/.R` folder
    - create `~/.R/Makevars` file
    - add the following lines to the file
    ```
