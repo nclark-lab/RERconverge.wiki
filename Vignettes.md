@@ -1,1 +1,1 @@
-For more information on running RERConverge, please see the full R [documentation](https://github.com/nclark-lab/RERconverge/blob/master/vignettes/WalkThroughBinaryVignetteWynn.Rmd) and R [vignettes](http://htmlpreview.github.io/?https://github.com/nclark-lab/RERconverge/blob/master/vignettes/RERconvergeAnalysisFullWalkthrough.html). 
+For more information on running RERConverge, please see the full R documentation and R [vignette](http://htmlpreview.github.io/?https://github.com/nclark-lab/RERconverge/blob/master/vignettes/RERconvergeAnalysisFullWalkthrough.html). 
