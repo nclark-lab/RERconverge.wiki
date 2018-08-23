@@ -132,7 +132,8 @@ If you are interested in installing from the source, please follow the steps sho
    weights
    phangorn  
    ```
-6. If you are going to install it in R command window, you can skip this step. Otherwise if you going to directly install it in RStudio, follow this step.
+6. **You are highly recommended to install the package in R command window and skip this step.** Rstudio has the problem to locate the `clang6` and `gfortran` compiler without extra configurations. We list a possible solution as follows but it may not work due to variations.
+
    - create `~/.R` folder
    - create `~/.R/Makevars` file
    - add the following lines to the file
@@ -141,7 +142,7 @@ If you are interested in installing from the source, please follow the steps sho
    CXX=/usr/local/clang6/bin/clang++
    CXX11=/usr/local/clang6/bin/clang++
    ```
-7. Install from Github
+7. Install from Github in R/Rstudio 
   ```
   library(devtools)
   install_github("nclark-lab/RERconverge")
