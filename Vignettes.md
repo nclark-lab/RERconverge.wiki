@@ -1,1 +1,1 @@
-For more information on running RERConverge, please see the full R documentation and R [vignette](https://cdn.rawgit.com/nclark-lab/RERconverge/master/vignettes/RERconvergeAnalysisFullWalkthrough.html). 
+For more information on running RERConverge, please see the [full R documentation](https://github.com/nclark-lab/RERconverge/blob/master/RERconverge-master.pdf) and R [vignette](https://cdn.rawgit.com/nclark-lab/RERconverge/master/vignettes/RERconvergeAnalysisFullWalkthrough.html). 
