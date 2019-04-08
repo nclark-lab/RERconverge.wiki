@@ -105,7 +105,7 @@
 For Mac users, you are highly recommanded to install from the binary file. But you still need to install all R package dependencies separately excluding `devtools` in order to make it work.
    - `R CMD INSTALL RERconverge_0.1.0_Mac.tgz`
    - The binary file is located here `https://github.com/wgmao/RERconverge/tree/master/OS` and may be not up to date. If you are interested in the development version of RERconverge, you need to install from the source.
-   - If you come across any installation issue, you can check ./FAQ for help. If you don't find a solution, submit an issue ticket.
+   - If you come across any installation issue, you can check [Install FAQ](./FAQ) for help. If you don't find a solution, submit an issue ticket.
 
 If you are interested in installing from the source, please follow the steps shown below.
 1. Install R
