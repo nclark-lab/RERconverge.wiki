@@ -96,9 +96,9 @@
  
  
 # Mac 10.13.1 (64 bit)
-For Mac users, you are highly recommended to install from the binary file. But you still need to install all R package dependencies separately excluding `devtools` in order to make it work.
+For Mac users, you are highly recommended to install from the binary file, but you still need to install all R package dependencies separately excluding `devtools` in order to make it work.
    - First, make sure your R version is at least the version under which the binary was compiled. If not, install the latest version of R.
-   - Next, install the dependent packages by executing the install GitHub function within R. The installation may fail to install the entire package, but dependencies will be installed.
+   - Next, install the dependent packages by executing the install GitHub function within R as below. The installation may fail to install the entire package, but dependencies will be installed.
   ```
   library(devtools)
   install_github("nclark-lab/RERconverge")
