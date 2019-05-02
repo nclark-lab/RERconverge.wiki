@@ -97,19 +97,19 @@
  
 # Mac 10.13.1 (64 bit)
 For Mac users, you are highly recommended to install from the binary file, but you still need to install all R package dependencies separately excluding `devtools` in order to make it work.
-   - First, make sure your R version is at least the version under which the binary was compiled. If not, install the latest version of R.
-   - Next, install the dependent packages by executing the install GitHub function within R as below. The installation may fail to install the entire package, but dependencies will be installed.
+   1. Make sure your R version is at least the version under which the binary was compiled. If not, install the latest version of R.
+   2. Install the dependent packages by executing the install GitHub function within R as below. The installation may fail to install the entire package, but dependencies will be installed.
   ```
   library(devtools)
   install_github("nclark-lab/RERconverge")
   ```
-   - Download the binary from `https://github.com/wgmao/RERconverge/tree/master/OS`.
-   - Finally, open the Terminal application and change directory to that in which the binary is located. Then, execute the following command in the Terminal:
-   - `R CMD INSTALL RERconverge_0.1.0_Mac.tgz`
+   3. Download the binary from `https://github.com/wgmao/RERconverge/tree/master/OS`.
+   4. Open the Terminal application and change directory to that in which the binary is located. Then, execute the following command in the Terminal:
+```R CMD INSTALL RERconverge_0.1.0_Mac.tgz```
    - If you are interested in the development version of RERconverge, you need to install from the source.
    - If you find any installation/source issue, you can check [Install FAQ](./FAQ) for help. If you don't find a solution, submit an issue ticket.
 
-If you are interested in installing from the source, please follow the steps shown below.
+*If you are interested in installing from the source*, please follow the steps shown below.
 1. Install R
    - `https://cran.r-project.org/bin/macosx/`
 2. Install dependcies for `devtools`
