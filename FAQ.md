@@ -5,5 +5,5 @@
   - You can download https://github.com/wgmao/RERconverge/blob/master/OS/libRlapack.dylib and put it in the corresponding directory **/Library/Frameworks/R.framework/Versions/3.5/Resources/lib/**. If the folder doesn't exist, you may need to create it accordingly.
 
 # Win
-### 1. ERROR: loading failed for 'i386'###
+### 1. ERROR: loading failed for 'i386'
 - Try to reinstall RTools **https://cran.r-project.org/bin/windows/Rtools/** with the latest version.
