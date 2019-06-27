@@ -1,4 +1,4 @@
-`wem26/rerconverge` is based on 'rocker/tidyverse'. Here we list steps to use this Docker image from scratch.
+`wem26/rerconverge` is based on `rocker/tidyverse`. Here we list steps to use this Docker image from scratch.
 
 ## 1. Install [Docker](https://docs.docker.com/install/)
 
