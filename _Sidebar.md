@@ -1,6 +1,4 @@
 * [Home](./Home)
-* [Getting Started](./Getting-Started)
   * [Install](./Install)
   * [Install FAQ](./FAQ)
-  * [Run](./Run)
   * [Vignette](./Vignettes)
