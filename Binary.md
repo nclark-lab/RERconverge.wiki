@@ -4,6 +4,6 @@
   library(devtools)
   install_github("nclark-lab/RERconverge", dependencies = T)
   ```
-   3. Download the binary from `https://github.com/wgmao/RERconverge/tree/master/OS`.
+   3. Download the binary from `https://github.com/nclark-lab/RERconverge/releases`.
    4. Open the Terminal application and change directory to that in which the binary is located. Then, execute the following command in the Terminal:
 ```R CMD INSTALL RERconverge_0.1.0_Mac.tgz```
