@@ -6,4 +6,4 @@
   ```
    3. Download the binary from `https://github.com/nclark-lab/RERconverge/releases`.
    4. Open the Terminal application and change directory to that in which the binary is located. Then, execute the following command in the Terminal:
-```R CMD INSTALL RERconverge_0.1.0_Mac.tgz```
+```R CMD INSTALL Mac.RERconverge_0.2.0.tgz```
