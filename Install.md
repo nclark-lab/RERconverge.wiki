@@ -10,7 +10,7 @@ We provide [instructions](./Github) for installation on **Ubuntu 14.04** (64 bit
 If you have trobules with the installation and you're familiar with Docker, we provide a Docker image (Docker Hub:wem26/rerconverge) for you to use RERconverge. Also we provide a brief [instruction](./Docker) on how to set up Docker.
 
 
-#PLATFORM-SPECIFIC INSTRUCTIONS
+# PLATFORM-SPECIFIC INSTRUCTIONS
 
 # Mac
 ### Install from the binary files
