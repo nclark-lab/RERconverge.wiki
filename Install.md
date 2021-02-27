@@ -4,7 +4,7 @@ We provide three ways for you to use RERconverge package. **We highly recommende
 You are highly recommended to install from the binary file, but you still need to install all R package dependencies separately excluding `devtools` in order to make it work. See below for detailed instructions.
 
 ## Install from the Github repository
-We provide [instructions](./Github) for installation on **Ubuntu 14.04** (64 bit), **Ubuntu 16.04** (64 bit), **CentOS 7** (64 bit), **Win 7** (64 bit), **Win 10** (64 bit) and **Mac 10.13.1** (64 bit).
+We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **Ubuntu 16.04** (64 bit), **CentOS 7** (64 bit), **Win 7** (64 bit), **Win 10** (64 bit) and **Mac 10.13.1** (64 bit).
 
 ## Use the Docker image
 If you have trobules with the installation and you're familiar with Docker, we provide a Docker image (Docker Hub:wem26/rerconverge) for you to use RERconverge. Also we provide a brief [instruction](./Docker) on how to set up Docker.
