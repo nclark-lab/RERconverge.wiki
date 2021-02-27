@@ -9,7 +9,9 @@ We provide [instructions](./Github) for installation on **Ubuntu 14.04** (64 bit
 ## Use the Docker image
 If you have trobules with the installation and you're familiar with Docker, we provide a Docker image (Docker Hub:wem26/rerconverge) for you to use RERconverge. Also we provide a brief [instruction](./Docker) on how to set up Docker.
 
-  
+
+#PLATFORM-SPECIFIC INSTRUCTIONS
+
 # Mac
 ### Install from the binary files
 For Mac users, you are highly recommended to install from the binary file, but you still need to install all R package dependencies separately excluding `devtools` in order to make it work.
