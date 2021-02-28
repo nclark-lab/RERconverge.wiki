@@ -21,7 +21,7 @@ For Mac users, you are highly recommended to install from the binary file, but y
   library(devtools)
   install_github("nclark-lab/RERconverge")
   ```
-   3. Download the binary from `https://github.com/wgmao/RERconverge/tree/master/OS`.
+   3. Download the binary from the [release](https://github.com/nclark-lab/RERconverge/releases) page.
    4. Open the Terminal application and change directory to that in which the binary is located. Then, execute the following command in the Terminal:
 ```R CMD INSTALL RERconverge_0.1.0_Mac.tgz```
    - If you are interested in the development version of RERconverge, you need to install from the source (see below).
