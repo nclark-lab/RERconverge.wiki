@@ -1,7 +1,5 @@
 * [Home](./Home)
   * [Install](./Install)
-    * [Install from Binary](./Binary)
-    * [Install from Github](./Github)
-    * [Use Docker Image](./Docker) 
   * [Install FAQ](./FAQ)
+  * [Use Docker Image](./Docker) 
   * [Vignette](./Vignettes)
