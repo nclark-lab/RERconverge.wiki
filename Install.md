@@ -28,7 +28,7 @@ For Mac users, you are highly recommended to install from the binary file, but y
    - If you find any installation/source issue, you can check [Install FAQ](./FAQ) for help. If you don't find a solution, submit an issue ticket.
 
 ### Install from source
-If you are **interested in installing from the source** or **the binary file doesn't work for you**, please follow the steps shown blow to install from source. The instructons are mainly based on the following post and many thanks to @kjf319 for directing us to this great resource.
+If you are **interested in installing from the source** or **the binary file doesn't work for you**, please follow the steps shown blow to install from source. The instructions are mainly based on the following post and many thanks to @kjf319 for directing us to this great resource.
 ```
 https://thecoatlessprofessor.com/programming/cpp/r-compiler-tools-for-rcpp-on-macos/
 ```
