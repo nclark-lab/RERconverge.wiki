@@ -41,6 +41,7 @@ https://thecoatlessprofessor.com/programming/cpp/r-compiler-tools-for-rcpp-on-ma
 2. Install `Xcode command line tools` and appropriate `gfortran` based on the macOS version
   - You can install `Xcode command line tools` by typing `xcode-select --install` in the Terminal
   - You can find `gfortran` installation files from `https://github.com/fxcoudert/gfortran-for-macOS/releases`. You need to select the appropriate version based on your macOS and processors.
+  - If this installation does not work, visit `https://cran.r-project.org/bin/macosx/tools/` to get the universal gfortran installer.
   - macOS may stop you from installing the `gfortran`. You can type `sudo spctl --master-disable` in the Terminal and try to install again. After installation, you can restore your setting by typing `sudo spctl --master-enable`,
 
 3. Install `devtools` package.
