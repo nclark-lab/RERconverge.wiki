@@ -1,6 +1,6 @@
 We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **Ubuntu 16.04** (64 bit), **CentOS 7** (64 bit), **Mac 10.13.1** (64 bit) **Win 7** (64 bit), and **Win 10** (64 bit). **Steps 3 and 4 below are universal, regardless of system.** If you meet any problem during the installation, you are welcome to create a new issue and we will help you to resolve it.
 
-# Ubuntu 14.04 (64 bit), Ubuntu 16.04 (64 bit)
+# Ubuntu 14.04 (64 bit), Ubuntu 16.04 (64 bit) setup
 1. Install R
    - add the following line to `/etc/apt/source.list`.
      - `deb https://cran.rstudio.com/bin/linux/ubuntu trusty/`
@@ -12,9 +12,10 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 2. Install dependcies for `devtools`
    - `sudo apt-get install libssl-dev`
    - `sudo apt-get install libcurl4-openssl-dev`
+3. See installation instructions below
 
 
-# CentOS 7 (64 bit)
+# CentOS 7 (64 bit) setup
 1. Install R
    ```
    su
@@ -27,9 +28,10 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
    yum install openssl-devel.x86-64
    yum install libcurl-devel.x86_64
    ```
+3. See installation instructions below
 
-   
-# Mac
+
+# Mac setup
 
 0. If you have troubles with previously installed `clang`, please follow this guidance to remove old installation files:
   - `https://thecoatlessprofessor.com/programming/cpp/r-compiler-tools-for-rcpp-on-macos/`
@@ -42,22 +44,23 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
   - You can install `Xcode command line tools` by typing `xcode-select --install` in the Terminal
   - You can find `gfortran` installation files from `https://github.com/fxcoudert/gfortran-for-macOS/releases`. You need to select the appropriate version based on your macOS and processors.
   - If this installation does not work, visit `https://cran.r-project.org/bin/macosx/tools/` to get the universal gfortran installer.
-  - macOS may stop you from installing the `gfortran`. You can type `sudo spctl --master-disable` in the Terminal and try to install again. After installation, you can restore your setting by typing `sudo spctl --master-enable`,
+  - macOS may stop you from installing the `gfortran`. You can type `sudo spctl --master-disable` in the Terminal and try to install again. After installation, you can restore your setting by typing `sudo spctl --master-enable`
+3. See installation instructions below
 
 
-# Win 7 (64 bit), Win 10 (64 bit)
+# Win 7 (64 bit), Win 10 (64 bit) setup
 1. Install R
    - `https://cran.r-project.org/bin/windows/base/`
 2. Install Rtools
    - `https://cran.r-project.org/bin/windows/Rtools/`
    - add `Rtools\bin` to the `Path`
+3. See installation instructions below
+
+# Universal installation instructions
+After you've done the setup for your system, all systems will have the same instructions for the R terminal:
 
 
-# All Systems
-After you've done the setup, all systems will have the same instructions for the R terminal:
-
-
-3. Install R package dependcies
+4. Install R package dependcies
    ```
    devtools
    RColorBrewer
@@ -68,19 +71,20 @@ After you've done the setup, all systems will have the same instructions for the
    ├──Rcpp
    geiger
    knitr
-   RcppArmadillo   
+   RcppArmadillo
    weights
    phangorn
    ```
-4. Install from Github
+5. Install from Github
    ```
    library(devtools)
    install_github("nclark-lab/RERconverge")
    ```
 That is all! Visit the tutorial vignette to begin using RERConverge.
 
+
 ### [Legacy] Mac installation extras: Docker and binaries
-These methods are pending deprecation, but we have left them here in case your installation does not go smoothly.
+These methods are pending deprecation, but we have left them here in case your installation does not go smoothly. Again, if you have a problem feel free to create an issue and we will help you resolve it.
 ### Use the Docker image
 If you have trobules with the installation and you're familiar with Docker, we provide a Docker image (Docker Hub:wem26/rerconverge) for you to use RERconverge. Also we provide a brief [instruction](./Docker) on how to set up Docker.
 
@@ -99,4 +103,3 @@ You still need to install all R package dependencies separately excluding `devto
    - If you find any installation/source issue, you can check [Install FAQ](./FAQ) for help. If you don't find a solution, submit an issue ticket.
 
 
- 
