@@ -60,7 +60,7 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 After you've done the setup for your system, all systems will have the same instructions for the R terminal:
 
 
-4. Install R package dependcies
+4. Install R package dependcies with `install.packages()`
    ```
    devtools
    RColorBrewer
