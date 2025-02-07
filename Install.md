@@ -33,26 +33,22 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 
 # Mac setup
 
-0. If you have troubles with previously installed `clang`, please follow this guidance to remove old installation files:
-  - `https://thecoatlessprofessor.com/programming/cpp/r-compiler-tools-for-rcpp-on-macos/`
-  -  many thanks to @kjf319 for directing us to this great resource.
-
 1. Install R, Rstudio from the official website
   - `https://cran.r-project.org/bin/macosx/`
 
 2. Install `Xcode command line tools` and appropriate `gfortran` based on the macOS version
-  - You can install `Xcode command line tools` by typing `xcode-select --install` in the Terminal
-  - You can find `gfortran` installation files from `https://github.com/fxcoudert/gfortran-for-macOS/releases`. You need to select the appropriate version based on your macOS and processors.
-  - If this installation does not work, visit `https://cran.r-project.org/bin/macosx/tools/` to get the universal gfortran installer.
-  - macOS may stop you from installing the `gfortran`. You can type `sudo spctl --master-disable` in the Terminal and try to install again. After installation, you can restore your setting by typing `sudo spctl --master-enable`
+  - Xcode: https://apps.apple.com/us/app/xcode/id497799835?mt=12
+    - If you prefer using the command line, type `xcode-select --install` in the Terminal
+  - For gfortran, visit this site and download the package from the header: https://cran.r-project.org/bin/macosx/tools/
+
 3. See installation instructions below
 
 
 # Win 7 (64 bit), Win 10 (64 bit) setup
 1. Install R
-   - `https://cran.r-project.org/bin/windows/base/`
+   - https://cran.r-project.org/bin/windows/base/
 2. Install Rtools
-   - `https://cran.r-project.org/bin/windows/Rtools/`
+   - https://cran.r-project.org/bin/windows/Rtools/
    - add `Rtools\bin` to the `Path`
 3. See installation instructions below
 
@@ -60,7 +56,7 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 After you've done the setup for your system, all systems will have the same instructions for the R terminal:
 
 
-4. Install R package dependcies with `install.packages()`
+4. Install R package dependcies
    ```
    devtools
    RColorBrewer
@@ -83,8 +79,18 @@ After you've done the setup for your system, all systems will have the same inst
 That is all! Visit the tutorial vignette to begin using RERConverge.
 
 
-### [Legacy] Mac installation extras: Docker and binaries
-These methods are pending deprecation, but we have left them here in case your installation does not go smoothly. Again, if you have a problem feel free to create an issue and we will help you resolve it.
+### [Legacy] Mac installation fixes: gfortran, docker, and binaries
+These methods are pending deprecation, but we have left them here in case your installation does not go smoothly.
+
+### `clang` replacement
+If you have troubles with previously installed `clang`, please follow this guidance to remove old installation files:
+  - `https://thecoatlessprofessor.com/programming/cpp/r-compiler-tools-for-rcpp-on-macos/`
+  -  many thanks to @kjf319 for directing us to this great resource.
+
+### Gfortran installation
+  - If the universal package does not work, you can find alternate `gfortran` installation files from `https://github.com/fxcoudert/gfortran-for-macOS/releases`. You need to select the appropriate version based on your macOS and processors.
+  - macOS may stop you from installing `gfortran`. You can type `sudo spctl --master-disable` in the Terminal and try to install again. After installation, you can restore your setting by typing `sudo spctl --master-enable`
+
 ### Use the Docker image
 If you have trobules with the installation and you're familiar with Docker, we provide a Docker image (Docker Hub:wem26/rerconverge) for you to use RERconverge. Also we provide a brief [instruction](./Docker) on how to set up Docker.
 
@@ -101,5 +107,3 @@ You still need to install all R package dependencies separately excluding `devto
    4. Open the Terminal application and change directory to that in which the binary is located. Then, execute the following command in the Terminal:
 ```R CMD INSTALL Mac_Big_Sur_R_4.0.0.RERconverge_0.1.0.tgz```
    - If you find any installation/source issue, you can check [Install FAQ](./FAQ) for help. If you don't find a solution, submit an issue ticket.
-
-
