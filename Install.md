@@ -39,7 +39,7 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 2. Install `Xcode command line tools` and appropriate `gfortran` based on the macOS version
   - Xcode: https://apps.apple.com/us/app/xcode/id497799835?mt=12
     - If you prefer using the command line, type `xcode-select --install` in the Terminal
-  - For gfortran, visit this site and download the package from the header: https://cran.r-project.org/bin/macosx/tools/
+  - For gfortran, visit this site and download the "universal" package from the top header section: https://cran.r-project.org/bin/macosx/tools/
 
 3. See installation instructions below
 
