@@ -34,12 +34,14 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 # Mac setup
 
 1. Install R, Rstudio from the official website
-  - [(https://cran.r-project.org/bin/macosx/)](https://cran.r-project.org/bin/macosx/)
+  - [https://cran.r-project.org/bin/macosx/](https://cran.r-project.org/bin/macosx/)
 
-2. Install `Xcode command line tools` and appropriate `gfortran` based on the macOS version, available at the following link:
-  - `https://mac.r-project.org/tools/`
+2. Install `Xcode command line tools` 
 
-3. See installation instructions below
+3. Install appropriate `gfortran` based on the macOS version, available at the following link:
+  - [https://mac.r-project.org/tools/](https://mac.r-project.org/tools/)
+
+3b. See installation instructions below
 
 
 # Win 7 (64 bit), Win 10 (64 bit) setup
