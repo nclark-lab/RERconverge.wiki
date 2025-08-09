@@ -41,7 +41,7 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 3. Install appropriate `gfortran` based on the macOS version, available at the following link:
   - [https://mac.r-project.org/tools/](https://mac.r-project.org/tools/)
 
-3b. See installation instructions below
+4. See installation instructions below
 
 
 # Win 7 (64 bit), Win 10 (64 bit) setup
