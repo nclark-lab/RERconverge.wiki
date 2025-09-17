@@ -77,7 +77,7 @@ After you've done the setup for your system, all systems will have the same inst
    install_github("nclark-lab/RERconverge")
    ```
    
-   **Attention Mac Users:** Some installations will complain that packages, such as ggtree and impute, are not available. This is because a recent version is not yet available on CRAN. Instead, use the 3 lines below to install them, or similar missing packages, and then rerun the install_github command.
+   **Attention** Some installations may complain that packages, such as ggtree and impute, are not available. This is because a recent version is not yet available on CRAN. Instead, use the 3 lines below to install them, or similar missing packages, and then rerun the install_github command.
     ```
     if (!require("BiocManager", quietly = TRUE))
         install.packages("BiocManager")
