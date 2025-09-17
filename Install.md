@@ -36,7 +36,7 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 1. Install R, Rstudio from the official website
   - [https://cran.r-project.org/bin/macosx/](https://cran.r-project.org/bin/macosx/)
 
-2. Install `Xcode command line tools` 
+2. Install Xcode command line tools (through the App Store) 
 
 3. Install appropriate `gfortran` based on the macOS version, available at the following link:
   - [https://mac.r-project.org/tools/](https://mac.r-project.org/tools/)
@@ -77,7 +77,7 @@ After you've done the setup for your system, all systems will have the same inst
    install_github("nclark-lab/RERconverge")
    ```
    
-   **Attention** Some installations may complain that packages, such as ggtree and impute, are not available. This is because a recent version is not yet available on CRAN. Instead, use the 3 lines below to install them, or similar missing packages, and then rerun the install_github command.
+   **Attention** Some installations may complain that packages, such as ggtree and impute, are not available. This is because a version matching the latest R is not yet available on CRAN. Instead, use the 3 lines below to install them, or similar missing packages, using Bioconductor, and then rerun the `install_github()` command.
     ```
     if (!require("BiocManager", quietly = TRUE))
         install.packages("BiocManager")
