@@ -33,15 +33,15 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 
 # Mac setup
 
-1. Install R, Rstudio from the official website
-  - [https://cran.r-project.org/bin/macosx/](https://cran.r-project.org/bin/macosx/)
+1. Install [R](https://cran.r-project.org/bin/macosx/) and [Rstudio](https://posit.co/products/open-source/rstudio). Guidance here:
+  - [https://rstudio-education.github.io/hopr/starting.html](https://rstudio-education.github.io/hopr/starting.html)
 
 2. Install Xcode command line tools (through the App Store) 
 
 3. Install appropriate `gfortran` based on the macOS version, available at the following link:
   - [https://mac.r-project.org/tools/](https://mac.r-project.org/tools/)
 
-4. See installation instructions below
+See installation instructions below.
 
 
 # Win 7 (64 bit), Win 10 (64 bit) setup
@@ -56,42 +56,27 @@ We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **U
 After you've done the setup for your system, all systems will have the same instructions for the R terminal:
 
 
-4. Install R package dependcies
+4. Install from Github
    ```
-   devtools
-   RColorBrewer
-   gplots
-   phytools
-   ├──ape
-   ├──maps
-   ├──Rcpp
-   geiger
-   knitr
-   RcppArmadillo
-   weights
-   phangorn
-   ```
-5. Install from Github
-   ```
-   library(devtools)
-   install_github("nclark-lab/RERconverge")
+   if (!require("pak", quietly = TRUE)) install.packages("pak")
+   pak::pak("nclark-lab/RERconverge")
    ```
    
-   **Attention** Some installations may complain that packages, such as ggtree and impute, are not available. This is because a version matching the latest R is not yet available on CRAN. Instead, use the 3 lines below to install them, or similar missing packages, using Bioconductor, and then rerun the `install_github()` command.
+   **Attention** Some installations may complain that packages, such as ggtree and impute, are not available. This is because a version matching the latest R is not yet available on CRAN. Instead, use the 3 lines below to install them, or similar missing packages, using Bioconductor, and then rerun the `pak::pak("nclark-lab/RERconverge")` command.
     ```
     if (!require("BiocManager", quietly = TRUE))
         install.packages("BiocManager")
     BiocManager::install("ggtree")
     BiocManager::install("impute")
 
-    install_github("nclark-lab/RERconverge")
+    pak::pak("nclark-lab/RERconverge")
     ```
 
-That is all! Visit the tutorial vignette to begin using RERConverge.
+That is all! Visit the [full walkthrough vignette](https://github.com/nclark-lab/RERconverge/blob/master/vignettes/FullWalkthroughUTD.pdf) to begin using RERConverge.
 
 
-### [Legacy] Mac installation fixes: gfortran, docker, and binaries
-These methods are pending deprecation, but we have left them here in case your installation does not go smoothly.
+### Legacy Mac installation fixes: gfortran, docker, and binaries
+The sections below describe methods that are pending deprecation, but we have left them here in case your installation does not go smoothly.
 
 ### `clang` replacement
 If you have troubles with previously installed `clang`, please follow this guidance to remove old installation files:
