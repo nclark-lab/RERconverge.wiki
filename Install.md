@@ -74,8 +74,9 @@ After you've done the setup for your system, all systems will have the same inst
 
 That is all! Visit the [full walkthrough vignette](https://github.com/nclark-lab/RERconverge/blob/master/vignettes/FullWalkthroughUTD.pdf) to begin using RERConverge.
 
+
 ---
-# Legacy Mac installation fixes: gfortran, docker, and binaries
+## Legacy Mac installation fixes: gfortran, docker, and binaries
 The sections below describe methods that are pending deprecation, but we have left them here in case your installation does not go smoothly.
 
 ### `clang` replacement
