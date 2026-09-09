@@ -1,4 +1,4 @@
-We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **Ubuntu 16.04** (64 bit), **CentOS 7** (64 bit), **Mac 10.13.1** (64 bit) **Win 7** (64 bit), and **Win 10** (64 bit). **Steps 4 and 5 below are universal, regardless of system.** If you meet any problem during the installation, you are welcome to create a new issue and we will help you to resolve it.
+We provide instructions below for installation on **Ubuntu 14.04** (64 bit), **Ubuntu 16.04** (64 bit), **CentOS 7** (64 bit), **Mac 10.13.1** (64 bit) **Win 7** (64 bit), and **Win 10** (64 bit). **Step 4 below is universal, regardless of system.**
 
 # Ubuntu 14.04 (64 bit), Ubuntu 16.04 (64 bit) setup
 1. Install R
@@ -74,8 +74,8 @@ After you've done the setup for your system, all systems will have the same inst
 
 That is all! Visit the [full walkthrough vignette](https://github.com/nclark-lab/RERconverge/blob/master/vignettes/FullWalkthroughUTD.pdf) to begin using RERConverge.
 
-
-### Legacy Mac installation fixes: gfortran, docker, and binaries
+---
+# Legacy Mac installation fixes: gfortran, docker, and binaries
 The sections below describe methods that are pending deprecation, but we have left them here in case your installation does not go smoothly.
 
 ### `clang` replacement
